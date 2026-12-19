@@ -1,8 +1,7 @@
-import { render, screen } from '@testing-library/react';
-import App from './App';
+import { render, screen } from "@testing-library/react";
+import Logo from "./components/Logo";
 
-test('renders learn react link', () => {
-  render(<App />);
-  const linkElement = screen.getByText(/learn react/i);
-  expect(linkElement).toBeInTheDocument();
+test("renders the logo", () => {
+  render(<Logo />);
+  expect(screen.getByRole("img", { name: /mahalingam m logo/i })).toBeInTheDocument();
 });

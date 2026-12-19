@@ -6,34 +6,9 @@ import Particle from "../Particle";
 import Home2 from "./Home2";
 import Type from "./Type";
 import Reveal from "../Reveal";
-import { AiFillGithub } from "react-icons/ai";
-import { FaLinkedinIn, FaEnvelope, FaArrowRight } from "react-icons/fa";
+import { FaArrowRight } from "react-icons/fa";
+import Socials from "../Socials";
 import { profile } from "../../data/content";
-
-function Socials() {
-  const items = [
-    { href: profile.github, label: "GitHub", icon: <AiFillGithub />, external: true },
-    { href: profile.linkedin, label: "LinkedIn", icon: <FaLinkedinIn />, external: true },
-    { href: profile.huggingface, label: "Hugging Face", icon: <span className="hf-emoji">🤗</span>, external: true },
-    { href: `mailto:${profile.email}`, label: "Email", icon: <FaEnvelope /> },
-  ];
-  return (
-    <ul className="hero-socials">
-      {items.map((i) => (
-        <li key={i.label}>
-          <a
-            href={i.href}
-            aria-label={i.label}
-            title={i.label}
-            {...(i.external ? { target: "_blank", rel: "noreferrer" } : {})}
-          >
-            {i.icon}
-          </a>
-        </li>
-      ))}
-    </ul>
-  );
-}
 
 function Home() {
   return (

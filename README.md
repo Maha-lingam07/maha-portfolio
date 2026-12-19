@@ -1,76 +1,91 @@
-<h2 align="center">
-  Portfolio Website - v2.0<br/>
-  <a href="https://soumyajit.vercel.app/" target="_blank">soumyajit.tech</a>
-</h2>
-<div align="center">
-  <img alt="Demo" src="./Images/readme-img1.png" />
-</div>
+<h1 align="center">Mahalingam M · Portfolio</h1>
 
-<br/>
+<p align="center">
+  AI / ML practitioner · Data Science @ IIT Madras · AI Quality Specialist @ Outlier AI
+</p>
 
-<center>
+<p align="center">
+  <a href="https://github.com/Maha-lingam07">GitHub</a> ·
+  <a href="https://www.linkedin.com/in/mahalingam-2k02/">LinkedIn</a> ·
+  <a href="https://www.kaggle.com/mahalingam07">Kaggle</a> ·
+  <a href="https://huggingface.co/mahalingam-07">Hugging Face</a> ·
+  <a href="mailto:maha2k002@gmail.com">Email</a>
+</p>
 
-[![forthebadge](https://forthebadge.com/images/badges/built-with-love.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com) &nbsp;
-[![forthebadge](https://forthebadge.com/images/badges/open-source.svg)](https://forthebadge.com) &nbsp;
-![GitHub Repo stars](https://img.shields.io/github/stars/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge) &nbsp;
-![GitHub forks](https://img.shields.io/github/forks/soumyajit4419/Portfolio?color=red&logo=github&style=for-the-badge)
+<p align="center">
+  <img alt="Portfolio home page" src="./Images/preview.png" width="900" />
+</p>
 
-</center>
+## About
 
-<h3 align="center">
-    🔹
-    <a href="https://github.com/soumyajit4419/Portfolio/issues">Report Bug</a> &nbsp; &nbsp;
-    🔹
-    <a href="https://github.com/soumyajit4419/Portfolio/issues">Request Feature</a>
-</h3>
+My personal portfolio: the projects I've built, where I've worked and studied, my certifications, and the creative work I do away from the keyboard. It's a single-page React app with a dark, animated look: an animated logo, scroll-triggered reveals, tilting project cards, and a scrolling skills strip.
 
-## TL;DR
+## Sections
 
-You can fork this repo to modify and make changes of your own. Please give me proper credit by linking back to [Soumyajit4419](https://github.com/soumyajit4419/Portfolio). Thanks!
+| Page | What's on it |
+| --- | --- |
+| **Home** | Introduction, quick stats, and my skillset grouped by what I do (Machine Learning, Generative AI & LLMs, Data & Analytics, Build & Ship) |
+| **Projects** | My six best projects as cards, followed by a list of other projects |
+| **Journey** | Experience and education on one timeline |
+| **Certifications** | Microsoft, IBM, LinkedIn Learning and Google Cloud credentials |
+| **Beyond Code** | Photography, drawings and hands-on making, with a filterable gallery |
 
-## Built With
+## Built with
 
-My personal portfolio <a href="https://soumyajit.vercel.app/" target="_blank">soumyajit.tech</a> which features some of my github projects as well as my resume and technical skills.<br/>
+- React 17 and React Router
+- React Bootstrap
+- react-tsparticles, react-parallax-tilt and typewriter-effect for motion
+- react-icons
+- Space Grotesk and Sora from Google Fonts
 
-This project was built using these technologies.
+## Run it locally
 
-- React.js
-- Node.js
-- Express.js
-- CSS3
-- VsCode
-- Vercel
+You need [Node.js](https://nodejs.org/) installed.
 
-## Features
+```bash
+npm install
+npm start        # dev server at http://localhost:3000
+npm run build    # production build in ./build
+npm test         # run the tests
+```
 
-**📖 Multi-Page Layout**
+## Editing the content
 
-**🎨 Styled with React-Bootstrap and Css with easy to customize colors**
+All text lives in **`src/data/content.js`**, so you rarely need to touch the components.
 
-**📱 Fully Responsive**
+- **Profile, intro and stats:** `profile` and `about`
+- **Skills:** `skillGroups` and `dailyDrivers`
+- **Projects:** `featuredProjects` (keep it to six) and `otherProjects`
+- **Experience and education:** `journey`
+- **Certifications:** `certifications`
+- **Gallery:** `gallery`
 
-## Getting Started
+### Adding images
 
-Clone down this repository. You will need `node.js` and `git` installed globally on your machine.
+1. Put project screenshots in `src/Assets/Projects/` and photos or drawings in `src/Assets/Gallery/`.
+2. Import the file at the top of `content.js`, for example `import nobg from "../Assets/Projects/nobg.png";`
+3. Set it on the entry: `image: nobg` for a project, or `src: nobg` for a gallery item.
 
-## 🛠 Installation and Setup Instructions
+Projects without an image get a generated cover, and gallery categories with no items show a "coming soon" tile.
 
-1. Installation: `npm install`
+## Project structure
 
-2. In the project directory, you can run: `npm start`
+```
+src/
+├── data/content.js      # all portfolio content
+├── components/
+│   ├── Home/            # hero, intro, skillset
+│   ├── Projects/        # project cards and page
+│   ├── Resume/          # Journey timeline
+│   ├── Certifications.js
+│   ├── Portfolio.js     # Beyond Code gallery
+│   ├── Logo.js          # animated logo
+│   └── ...              # navbar, footer and animation helpers
+├── Assets/              # images and tech icons
+├── style.css            # base layout
+└── revamp.css           # theme, components and animations
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
-The page will reload if you make edits.
+## Credits
 
-## Usage Instructions
-
-Open the project folder and Navigate to `/src/components/`. <br/>
-You will find all the components used and you can edit your information accordingly.
-
-### Show your support
-
-Give a ⭐ if you like this website!
-
-<a href="https://www.buymeacoffee.com/soumyajit4419" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-violet.png" alt="Buy Me A Coffee" height= "60px" width= "217px" ></a>
+I built this site on top of [this open-source portfolio template](https://github.com/soumyajit4419/Portfolio) and redesigned and rewrote it with the help of Claude.

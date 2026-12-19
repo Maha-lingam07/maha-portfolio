@@ -1,7 +1,6 @@
 import React from "react";
 import { Container } from "react-bootstrap";
-import { AiFillGithub } from "react-icons/ai";
-import { FaLinkedinIn, FaEnvelope } from "react-icons/fa";
+import Socials from "./Socials";
 import Logo from "./Logo";
 import { profile } from "../data/content";
 
@@ -18,23 +17,7 @@ function Footer() {
           </div>
         </div>
         <p className="site-footer-note">Designed &amp; built with curiosity, React and a lot of coffee.</p>
-        <ul className="site-footer-icons">
-          <li>
-            <a href={profile.github} aria-label="GitHub" target="_blank" rel="noopener noreferrer">
-              <AiFillGithub />
-            </a>
-          </li>
-          <li>
-            <a href={profile.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener noreferrer">
-              <FaLinkedinIn />
-            </a>
-          </li>
-          <li>
-            <a href={`mailto:${profile.email}`} aria-label="Email">
-              <FaEnvelope />
-            </a>
-          </li>
-        </ul>
+        <Socials className="site-footer-icons" />
       </Container>
     </footer>
   );

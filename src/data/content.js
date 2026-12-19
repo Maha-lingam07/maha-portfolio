@@ -37,6 +37,7 @@ export const profile = {
   github: "https://github.com/Maha-lingam07",
   linkedin: "https://www.linkedin.com/in/mahalingam-2k02/",
   huggingface: "https://huggingface.co/mahalingam-07",
+  kaggle: "https://www.kaggle.com/mahalingam07",
   status: "AI Quality Specialist @ Outlier AI",
   roles: [
     "AI / ML Practitioner",

@@ -14,7 +14,7 @@
   --text: #ece6f5;
   --muted: #b2a6c9;
   --brand-gradient: linear-gradient(110deg, #5ee7ff 0%, #c770f0 45%, #ff7ac6 100%);
-  --display: "Outfit", "PT Mono", sans-serif;
+  --display: "Sora", "Space Grotesk", sans-serif;
   --radius: 20px;
 }
 
@@ -475,6 +475,9 @@ a {
 }
 
 .status-pill {
+  font-family: var(--display);
+  font-weight: 600;
+  letter-spacing: 0.01em;
   display: inline-flex;
   align-items: center;
   gap: 0.6rem;
@@ -576,9 +579,14 @@ a {
   background: rgba(199, 112, 240, 0.15);
   box-shadow: 0 10px 24px rgba(199, 112, 240, 0.3);
 }
-.hf-emoji {
-  font-size: 1.15rem;
-  line-height: 1;
+.social-img {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+.site-footer-icons .social-img {
+  width: 17px;
+  height: 17px;
 }
 
 .hero-art-col {
