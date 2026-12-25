@@ -16,7 +16,7 @@ function Projects() {
           eyebrow="Featured work"
           title="Things I've"
           highlight="built"
-          subtitle="Six projects I'm proudest of, spanning machine learning, generative AI, computer vision and hands-on materials research."
+          subtitle="Here is the projects I Built spanning machine learning, generative AI, computer vision and more"
         />
         <Row className="g-4 featured-grid">
           {featuredProjects.slice(0, 6).map((project, i) => (

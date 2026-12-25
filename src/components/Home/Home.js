@@ -61,10 +61,10 @@ function Home() {
       <Container className="contact-band-wrap">
         <Reveal variant="zoom" className="contact-band">
           <h2>
-            Got a problem worth <span className="gradient-text">modelling?</span>
+            Want to say <span className="gradient-text">Hi?</span>
           </h2>
           <p>
-            I'm always up for conversations about ML, LLM evaluation, or a project that needs a curious builder.
+            I'm always up for conversations about <span className="gradient-text">AI/ML, Agents, Events and L I F E !</span>
           </p>
           <div className="hero-ctas justify-content-center">
             <a href={`mailto:${profile.email}`} className="btn-glow">

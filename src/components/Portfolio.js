@@ -61,10 +61,10 @@ function Portfolio() {
       <Particle />
       <Container>
         <SectionHeading
-          eyebrow="Off the clock"
-          title="Beyond"
-          highlight="Code"
-          subtitle="The work that keeps me curious when the laptop is closed: photographs, drawings and things I make with my hands."
+          eyebrow="Others"
+          title="Don't"
+          highlight="Scroll"
+          subtitle="Here is some unimportant stuffs, I advise not to waste your time here"
         />
         <Reveal className="filter-bar" delay={100}>
           {["All", ...galleryCategories].map((c) => (

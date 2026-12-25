@@ -11,7 +11,6 @@
  */
 
 import Python from "../Assets/TechIcons/Python.svg";
-import Java from "../Assets/TechIcons/Java.svg";
 import SQL from "../Assets/TechIcons/SQL.svg";
 import PyTorch from "../Assets/TechIcons/pytorch.svg";
 import ScikitLearn from "../Assets/TechIcons/scikitlearn.svg";
@@ -28,11 +27,22 @@ import GoogleCloud from "../Assets/TechIcons/Google Cloud.svg";
 import Git from "../Assets/TechIcons/Git.svg";
 import GitHub from "../Assets/TechIcons/GitHub.svg";
 import Linux from "../Assets/TechIcons/Linux.svg";
+import Nvidia from "../Assets/TechIcons/Nvidia.svg";
+import langgraph from "../Assets/TechIcons/langgraph.svg";
+import adk from "../Assets/TechIcons/adk.png";
+import azure from "../Assets/TechIcons/azure.svg"
+import lgbm from "../Assets/TechIcons/lgbm.png"
+import stat from "../Assets/TechIcons/stat.png"
+import cb from "../Assets/TechIcons/CatBoost.png"
+import xgb from "../Assets/TechIcons/xgb.png"
+import hf from "../Assets/TechIcons/huggingface.svg"
+import pg from "../Assets/TechIcons/postgresql.svg"
+import pbi from "../Assets/TechIcons/Power-Bi.svg"
 
 export const profile = {
   name: "Mahalingam M",
   firstName: "Mahalingam",
-  location: "Chennai, India",
+  location: "Tenkasi, TN, India",
   email: "maha2k002@gmail.com",
   github: "https://github.com/Maha-lingam07",
   linkedin: "https://www.linkedin.com/in/mahalingam-2k02/",
@@ -41,29 +51,28 @@ export const profile = {
   status: "AI Quality Specialist @ Outlier AI",
   roles: [
     "AI / ML Practitioner",
-    "Data Science @ IIT Madras",
-    "LLM Evaluation & RLHF",
-    "Builder of practical AI tools",
+    "Data Science Undergraduate",
+    "AI Quality Analyst",
+    "Builder of practical AI tools and Applications",
   ],
   tagline:
-    "I build machine-learning systems that solve real problems, and I help AI models get things right by evaluating where they go wrong.",
+    "I build machine-learning models to solve real problems, and I help AI models get things right by Annotation and Evaluation.",
 };
 
 export const about = {
   paragraphs: [
-    "I'm Mahalingam, a Data Science student at IIT Madras who took an unusual road into AI. I started out in Ceramic Technology at Anna University, where I learned to design experiments, measure carefully and learn from the trials that fail. I bring that same mindset to machine learning today.",
-    "I work mostly with Python, PyTorch, scikit-learn and SQL, building everything from gradient-boosted ensembles and neural networks to self-correcting RAG pipelines, computer-vision apps and AI-powered automation.",
-    "As an AI Quality Specialist at Outlier AI, I review and label LLM responses for factual accuracy, sound reasoning and instruction-following, helping train models that people can actually trust.",
+    "I'm Mahalingam, a Data Science student at IIT Madras. I started out in Ceramic Technology at Anna University, where I learned to design experiments, measure carefully and learn from the trials that fail. I bring that same mindset to machine learning today.",
+    "I work mostly with Python, PyTorch, scikit-learn and SQL. I love building Machine Learning and Deep Learning models from scratch, Fine Tuning LLMs for specific applications, Creating AI agents, RAG pipelines and AI powered applications.",
+    "As an AI Quality Specialist at Outlier AI, I Annotate Training data and review Model responses for factual accuracy, helping train models that people can actually trust.",
   ],
   interests: [
     "Applied ML",
-    "LLM evaluation",
-    "RAG systems",
-    "Computer vision",
-    "AI × Materials",
+    "Model evaluation",
+    "AI Applications",
+    "Mathematics",
   ],
   highlights: [
-    { value: "0.75", label: "macro-F1 on 279K listings" },
+    { value: "Top 2.15%", label: "at Python Course among 8.5K students" },
     { value: "90%+", label: "annotation accuracy at Outlier AI" },
     { value: "75%", label: "manual work cut by InSearch" },
     { value: "6", label: "featured builds across ML, GenAI & CV" },
@@ -103,12 +112,14 @@ export const skillGroups = [
       ["Python", Python],
       ["PyTorch", PyTorch],
       ["scikit-learn", ScikitLearn],
-      ["LightGBM"],
-      ["XGBoost"],
-      ["CatBoost"],
-      ["Statsmodels"],
+      ["CUDA",Nvidia],
+      ["LightGBM",lgbm],
+      ["XGBoost",xgb],
+      ["CatBoost",cb],
+      ["Statsmodels",stat],
     ],
-    extra: ["Feature engineering", "Predictive modelling", "Transfer learning", "Model evaluation"],
+    extra: ["Data Processing","Feature engineering", "Predictive modelling",
+      "Model evaluation","Hyperparameter Tuning","Transfer learning","Fine Tuning"],
   },
   {
     title: "Generative AI & LLMs",
@@ -117,13 +128,13 @@ export const skillGroups = [
     size: "normal",
     core: [
       ["LangChain", LangChain],
-      ["LangGraph"],
-      ["RAG"],
-      ["Hugging Face"],
-      ["NVIDIA NIM"],
-      ["Google ADK"],
+      ["LangGraph",langgraph],
+      ["Hugging Face",hf],
+      ["NVIDIA NIM",Nvidia],
+      ["Google ADK",adk],
+      ["PG Vectors",pg]
     ],
-    extra: ["RLHF data labelling", "LLM output evaluation"],
+    extra: ["Agentic AI", "RAG Pipeline"],
   },
   {
     title: "Data & Analytics",
@@ -136,8 +147,9 @@ export const skillGroups = [
       ["NumPy", NumPy],
       ["Matplotlib", Matplotlib],
       ["Seaborn", Seaborn],
+      ["Power BI",pbi]
     ],
-    extra: ["Power BI", "Tableau", "Looker"],
+    extra: ["Tableau", "Looker","MS Excel"],
   },
   {
     title: "Build & Ship",
@@ -149,19 +161,18 @@ export const skillGroups = [
       ["Flask", Flask],
       ["React", ReactIcon],
       ["Next.js", NextJs],
-      ["Java", Java],
-      ["Google Cloud", GoogleCloud],
+      ["MS Azure", azure],
       ["Linux", Linux],
       ["Git", Git],
+      ["GitHub",GitHub]
     ],
     extra: [
       "TypeScript",
-      "BigQuery",
-      "Cloud SQL",
-      "IBM Db2",
       "SQL Server",
-      "DirectML",
-      "GitHub",
+      "Claude Code",
+      "Codex",
+      "Antigravity",
+      "Opencode"
     ],
   },
 ];
@@ -174,25 +185,36 @@ export const skillGroups = [
  */
 export const featuredProjects = [
   {
+    title: "Child-GPT",
+    category: "Agentic AI",
+    metric: "Live",
+    icon: "home",
+    accent: "#7f8cff",
+    tech: ["Python", "Google ADK", "Flask", "Gemini 3.5 flash lite",],
+    description:
+      "A child-friendly chatbot powered by Google ADK and Gemini 3.5 Flash-Lite. It answers questions with simple, cheerful explanations, reviews responses for safety, and refines them before sharing. The web app features a friendly dog companion and a resettable chat.",
+    link: "https://github.com/Maha-lingam07/Child-GPT",
+  },
+  {
     title: "Workspace Rental Price Tier Prediction",
     category: "Machine Learning",
     metric: "0.75 macro-F1",
     icon: "building",
     accent: "#c770f0",
-    tech: ["Python", "LightGBM", "XGBoost", "CatBoost", "scikit-learn"],
+    tech: ["Python", "scikit-learn", "LightGBM", "XGBoost", "CatBoost",],
     description:
       "A four-class pricing model for 279,746 workspace listings. I engineered 259 features and stacked LightGBM, XGBoost and CatBoost under a Ridge meta-learner, reaching 0.7499 macro-F1 with five-fold stratified cross-validation.",
     link: "https://github.com/Maha-lingam07",
   },
   {
-    title: "Housing Price Prediction",
-    category: "Deep Learning",
-    metric: "R² 0.79",
-    icon: "home",
-    accent: "#7f8cff",
-    tech: ["Python", "PyTorch", "scikit-learn", "Pandas", "NumPy"],
+    title: "Laygent",
+    category: "Agentic Platform",
+    metric: "Live",
+    icon: "flask",
+    accent: "#ffb86b",
+    tech: ["LangGraph", "FastAPI", "PostgreSQL", "Groq", "Streamlit"],
     description:
-      "A PyTorch neural-network regressor trained on 20,640 California housing records. Geographic feature engineering and leak-free scaling (fitted on training data only) delivered R² 0.79 and RMSE 0.53 on a held-out 10% split.",
+      "Laygent is a multi-agent AI platform that lets users ask plain-English questions about their documents, SQL databases and spreadsheets. A LangGraph supervisor sends each question to the right agent: document Q&A with page citations, read-only Text-to-SQL, or data analysis with charts. If a question needs several agents, it combines their answers.",
     link: "https://github.com/Maha-lingam07",
   },
   {
@@ -204,18 +226,7 @@ export const featuredProjects = [
     tech: ["LangChain", "LangGraph", "Pinecone", "Hugging Face", "NVIDIA NIM"],
     description:
       "Chat with any PDF, with guardrails. Semantic retrieval feeds a generator agent, a critic agent grades every answer, weak queries are reformulated within a bounded loop, and the bot says so honestly when the evidence isn't there.",
-    link: "https://github.com/Maha-lingam07",
-  },
-  {
-    title: "InSearch: Creator Research Automation",
-    category: "AI Automation",
-    metric: "75% less manual work",
-    icon: "search",
-    accent: "#ff7ac6",
-    tech: ["TypeScript", "Next.js", "React", "Google Cloud", "NVIDIA models"],
-    description:
-      "An end-to-end platform for influencer campaigns: set up a campaign, review and score creators for relevance, generate personalised outreach emails and track every conversation, cutting manual effort by 75%.",
-    link: "https://github.com/Maha-lingam07",
+    link: "https://github.com/Maha-lingam07/PRAG-CHAT",
   },
   {
     title: "NoBG: Background Remover",
@@ -223,21 +234,21 @@ export const featuredProjects = [
     metric: "CUDA-accelerated",
     icon: "magic",
     accent: "#9d7bff",
-    tech: ["Python", "PyTorch", "FastAPI", "RMBG / IS-Net"],
+    tech: ["Python", "PyTorch", "FastAPI", "RMBG / IS-Net","Transfer Learning"],
     description:
       "A fast, responsive background remover powered by an RMBG / IS-Net segmentation model. Images are processed entirely in memory with optional CUDA acceleration, and you can drop in a custom background before downloading.",
-    link: "https://github.com/Maha-lingam07",
+    link: "https://github.com/Maha-lingam07/NoBG",
   },
   {
-    title: "Glass Hemisphere Prototype",
-    category: "Materials R&D",
-    metric: "Hands-on prototyping",
-    icon: "flask",
-    accent: "#ffb86b",
-    tech: ["CATIA V5", "VMC machining", "Glass processing", "Mould design"],
+    title: "Codeforces Companion",
+    category: "Python IDE",
+    metric: "Live",
+    icon: "magic",
+    accent: "#9d7bff",
+    tech: ["Python", "PyQT", "Jedi"],
     description:
-      "A manufacturing study from design to furnace: moulds modelled in CATIA V5 and machined on a VMC, then trials with glass compositions, melting and forming. Preheating and controlled cooling tackled thermal shock; a flawless hemisphere stayed out of reach, but the lessons stuck.",
-    link: "",
+      "CF Companion is a desktop app for writing, running and testing Python solutions to Codeforces problems. It runs your code on the input you give, compares the result with the expected output, and suggests code as you type using Jedi. It also shows any Codeforces user's rating, graphs, and contest and submission history in a modern PyQt6 interface.",
+    link: "https://github.com/Maha-lingam07/Codeforces-Companion",
   },
 ];
 
@@ -284,6 +295,17 @@ export const journey = [
       "Studied materials and manufacturing, where I first learned to run experiments, measure results and iterate.",
     ],
   },
+  {
+    type: "education",
+    title: "HSC",
+    org: "St Xavier's Hr Sec School",
+    place: "Palayamkottai",
+    period: "Completed",
+    score: "Score: 84.1%",
+    points: [
+      "Studied Mathematics and Computer Science",
+    ],
+  },
 ];
 
 /*
@@ -296,28 +318,28 @@ export const certifications = [
     issuer: "Microsoft Certified",
     issuerKey: "microsoft",
     detail: "Core AI and machine-learning concepts, and the Azure services that put them to work.",
-    link: "",
+    link: "https://learn.microsoft.com/api/credentials/share/en-us/Mahalingam-0305/B5378EB35A62D99B?sharingId=D19425C8C2A968AF",
   },
   {
     title: "RDBMS with DB2",
     issuer: "IBM",
     issuerKey: "ibm",
     detail: "Relational database design, SQL and administration on IBM Db2.",
-    link: "",
+    link: "https://courses.cognitiveclass.ai/certificates/596537d9249546008b018a15de7e9bc5",
   },
   {
     title: "Linux CentOS",
     issuer: "LinkedIn Learning · NASBA CPE accredited",
     issuerKey: "linkedin",
     detail: "Working confidently on the Linux command line and administering CentOS systems.",
-    link: "",
+    link: "https://drive.google.com/file/d/1c9T2_YpDdhwDB7KdKCgWj53DYzJCFMqi/view?usp=drive_link",
   },
   {
     title: "Google Cloud Skill Badges",
     issuer: "Google Cloud",
     issuerKey: "google",
     detail: "Hands-on labs across Cloud SQL, BigQuery, Looker ML, AppSheet and related tools.",
-    link: "",
+    link: "https://www.skills.google/public_profiles/82434944-9b8a-41bd-89d9-b9743b1c92e8",
   },
 ];
 

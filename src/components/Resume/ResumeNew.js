@@ -16,7 +16,7 @@ function ResumeNew() {
           eyebrow="Journey"
           title="Experience &"
           highlight="Education"
-          subtitle="From ceramics labs to large language models: where I've worked and what I've studied."
+          subtitle="Timeline of Work and Education"
         />
         <div className="timeline">
           {journey.map((item, i) => {

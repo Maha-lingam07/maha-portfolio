@@ -24,6 +24,18 @@ html {
 
 .App {
   color: var(--text);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Page content grows so the footer always sits at the bottom. */
+.page-transition {
+  flex: 1 0 auto;
+}
+
+.site-footer {
+  flex-shrink: 0;
 }
 
 ::selection {
@@ -126,8 +138,11 @@ a {
 }
 
 /* ---------- Page transitions ---------- */
+/* "backwards" (not "both") so no transform stays on this wrapper after the
+   fade-in. A leftover transform would break the fixed particle background
+   and leave a gap under the footer. */
 .page-transition {
-  animation: page-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+  animation: page-in 0.6s cubic-bezier(0.2, 0.7, 0.2, 1) backwards;
 }
 
 @keyframes page-in {
@@ -718,7 +733,9 @@ a {
   animation: spin 14s linear infinite;
 }
 .avatar-frame img {
+  display: block;
   border-radius: 50%;
+  clip-path: circle(48.5%);
   background: #1a1130;
   animation: spin 14s linear infinite reverse;
 }

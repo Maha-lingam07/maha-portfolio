@@ -12,7 +12,7 @@ const links = [
   { to: "/project", label: "Projects", icon: <AiOutlineFundProjectionScreen /> },
   { to: "/journey", label: "Journey", icon: <BsSignpostSplit /> },
   { to: "/certifications", label: "Certifications", icon: <BsPatchCheck /> },
-  { to: "/beyond-code", label: "Beyond Code", icon: <BsStars /> },
+  { to: "/beyond-code", label: "Others", icon: <BsStars /> },
 ];
 
 function NavBar() {

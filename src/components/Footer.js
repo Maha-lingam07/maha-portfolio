@@ -16,7 +16,7 @@ function Footer() {
             <span>{profile.location} · © {year}</span>
           </div>
         </div>
-        <p className="site-footer-note">Designed &amp; built with curiosity, React and a lot of coffee.</p>
+        <p className="site-footer-note">Feel Free to Contribute &amp; Use any of my code</p>
         <Socials className="site-footer-icons" />
       </Container>
     </footer>
