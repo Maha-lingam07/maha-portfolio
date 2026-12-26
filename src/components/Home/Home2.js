@@ -1,6 +1,6 @@
 import React from "react";
 import { Container, Row, Col } from "react-bootstrap";
-import myImg from "../../Assets/avatar.gif";
+import myImg from "../../Assets/avatar.svg";
 import Tilt from "react-parallax-tilt";
 import Skillset from "./Skillset";
 import Reveal from "../Reveal";
@@ -33,7 +33,7 @@ function Home2() {
               <Reveal variant="zoom">
                 <Tilt tiltMaxAngleX={10} tiltMaxAngleY={10} glareEnable glareMaxOpacity={0.15} glareBorderRadius="50%">
                   <div className="avatar-frame">
-                    <img src={myImg} className="img-fluid" alt="Animated avatar of Mahalingam" />
+                    <img src={myImg} className="img-fluid" alt="Illustrated avatar of Mahalingam" />
                   </div>
                 </Tilt>
               </Reveal>

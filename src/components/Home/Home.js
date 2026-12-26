@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import homeLogo from "../../Assets/home-main.svg";
 import Particle from "../Particle";
 import Home2 from "./Home2";
+import LiveTicker from "./LiveTicker";
 import Type from "./Type";
 import Reveal from "../Reveal";
 import { FaArrowRight } from "react-icons/fa";
@@ -15,6 +16,7 @@ function Home() {
     <section>
       <Container fluid className="home-section hero" id="home">
         <Particle />
+        <LiveTicker />
         <Container className="home-content">
           <Row className="align-items-center">
             <Col lg={7} className="hero-copy">

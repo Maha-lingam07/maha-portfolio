@@ -10,6 +10,12 @@
  *          ...  image: nobgCover,
  */
 
+import childGptCover from "../Assets/Projects/child-gpt.jpg";
+import priceTierCover from "../Assets/Projects/price-tier.png";
+import laygentCover from "../Assets/Projects/laygent.jpeg";
+import pragCover from "../Assets/Projects/prag.jpeg";
+import nobgCover from "../Assets/Projects/nobg.jpeg";
+import cfCover from "../Assets/Projects/codeforces-companion.png";
 import Python from "../Assets/TechIcons/Python.svg";
 import SQL from "../Assets/TechIcons/SQL.svg";
 import PyTorch from "../Assets/TechIcons/pytorch.svg";
@@ -186,6 +192,7 @@ export const skillGroups = [
 export const featuredProjects = [
   {
     title: "Child-GPT",
+    image: childGptCover,
     category: "Agentic AI",
     metric: "Live",
     icon: "home",
@@ -197,6 +204,7 @@ export const featuredProjects = [
   },
   {
     title: "Workspace Rental Price Tier Prediction",
+    image: priceTierCover,
     category: "Machine Learning",
     metric: "0.75 macro-F1",
     icon: "building",
@@ -208,6 +216,7 @@ export const featuredProjects = [
   },
   {
     title: "Laygent",
+    image: laygentCover,
     category: "Agentic Platform",
     metric: "Live",
     icon: "flask",
@@ -219,6 +228,7 @@ export const featuredProjects = [
   },
   {
     title: "PRAG-Chat: Self-Healing RAG",
+    image: pragCover,
     category: "Generative AI",
     metric: "Generator + critic agents",
     icon: "robot",
@@ -230,6 +240,7 @@ export const featuredProjects = [
   },
   {
     title: "NoBG: Background Remover",
+    image: nobgCover,
     category: "Computer Vision",
     metric: "CUDA-accelerated",
     icon: "magic",
@@ -241,6 +252,7 @@ export const featuredProjects = [
   },
   {
     title: "Codeforces Companion",
+    image: cfCover,
     category: "Python IDE",
     metric: "Live",
     icon: "magic",
@@ -359,4 +371,13 @@ export const gallery = [
     caption: "Mould design, glass melting and forming experiments.",
     src: "",
   },
+];
+
+/*
+ * Live projects shown in the scrolling ticker at the top of the homepage.
+ * Only the text is shown; clicking opens the url in a new tab.
+ */
+export const liveLinks = [
+  { emoji: "🕹️", text: "Play your favourite vintage games at FunJar", url: "https://fun-jar.vercel.app/" },
+  { emoji: "🧒", text: "Safest chatbot for Curious Children", url: "https://child-gpt.onrender.com/" },
 ];
