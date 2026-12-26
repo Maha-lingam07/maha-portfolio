@@ -1,10 +1,36 @@
 import React, { useEffect, useState } from "react";
 import { Container } from "react-bootstrap";
-import { FaCamera, FaPaintBrush, FaTools, FaTimes } from "react-icons/fa";
+import { FaCamera, FaPaintBrush, FaTools, FaTimes, FaHardHat } from "react-icons/fa";
 import Particle from "./Particle";
 import Reveal from "./Reveal";
 import SectionHeading from "./SectionHeading";
 import { gallery, galleryCategories } from "../data/content";
+
+/*
+ * This page is still being built. While true, visitors see an
+ * "under construction" sign instead of the gallery. Set it to false
+ * once you've added your photos and drawings to `gallery` in content.js.
+ */
+const UNDER_CONSTRUCTION = true;
+
+function UnderConstruction() {
+  return (
+    <Reveal variant="zoom" className="construction">
+      <div className="construction-tape" aria-hidden="true" />
+      <div className="construction-body">
+        <span className="construction-icon" aria-hidden="true">
+          <FaHardHat />
+        </span>
+        <h2>Under construction</h2>
+        <p>I'm still putting this corner together. check back soon.</p>
+        <div className="construction-progress" aria-hidden="true">
+          <span />
+        </div>
+      </div>
+      <div className="construction-tape" aria-hidden="true" />
+    </Reveal>
+  );
+}
 
 const categoryIcons = { Photography: FaCamera, Art: FaPaintBrush, Making: FaTools };
 const comingSoon = {
@@ -66,6 +92,10 @@ function Portfolio() {
           highlight="Scroll"
           subtitle="Here is some unimportant stuffs, I advise not to waste your time here"
         />
+        {UNDER_CONSTRUCTION ? (
+          <UnderConstruction />
+        ) : (
+        <>
         <Reveal className="filter-bar" delay={100}>
           {["All", ...galleryCategories].map((c) => (
             <button
@@ -85,6 +115,8 @@ function Portfolio() {
             </Reveal>
           ))}
         </div>
+        </>
+        )}
       </Container>
 
       {open && (
